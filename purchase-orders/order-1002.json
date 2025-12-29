@@ -1,0 +1,33 @@
+{
+  "orderId": "PO-1002",
+  "customerId": "CUST-002",
+  "customerName": "TechStart Inc.",
+  "orderDate": "2024-01-15T14:45:00",
+  "status": "NEW",
+  "lineItems": [
+    {
+      "sku": "LAPTOP-001",
+      "productName": "Business Laptop",
+      "quantity": 25,
+      "unitPrice": 899.00
+    },
+    {
+      "sku": "MONITOR-002",
+      "productName": "4K Monitor",
+      "quantity": 25,
+      "unitPrice": 349.00
+    },
+    {
+      "sku": "KEYBOARD-003",
+      "productName": "Mechanical Keyboard",
+      "quantity": 25,
+      "unitPrice": 129.00
+    },
+    {
+      "sku": "MOUSE-004",
+      "productName": "Ergonomic Mouse",
+      "quantity": 25,
+      "unitPrice": 79.00
+    }
+  ]
+}

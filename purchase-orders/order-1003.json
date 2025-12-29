@@ -1,0 +1,21 @@
+{
+  "orderId": "PO-1003",
+  "customerId": "CUST-003",
+  "customerName": "Global Supplies Ltd",
+  "orderDate": "2024-01-16T09:15:00",
+  "status": "NEW",
+  "lineItems": [
+    {
+      "sku": "PAPER-001",
+      "productName": "Premium Copy Paper (Case)",
+      "quantity": 100,
+      "unitPrice": 45.00
+    },
+    {
+      "sku": "INK-002",
+      "productName": "Printer Ink Cartridge",
+      "quantity": 50,
+      "unitPrice": 35.00
+    }
+  ]
+}

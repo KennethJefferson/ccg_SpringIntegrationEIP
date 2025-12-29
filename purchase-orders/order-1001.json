@@ -1,0 +1,27 @@
+{
+  "orderId": "PO-1001",
+  "customerId": "CUST-001",
+  "customerName": "Acme Corporation",
+  "orderDate": "2024-01-15T10:30:00",
+  "status": "NEW",
+  "lineItems": [
+    {
+      "sku": "WIDGET-001",
+      "productName": "Premium Widget",
+      "quantity": 10,
+      "unitPrice": 29.99
+    },
+    {
+      "sku": "GADGET-002",
+      "productName": "Super Gadget",
+      "quantity": 5,
+      "unitPrice": 49.99
+    },
+    {
+      "sku": "GIZMO-003",
+      "productName": "Mega Gizmo",
+      "quantity": 2,
+      "unitPrice": 99.99
+    }
+  ]
+}
